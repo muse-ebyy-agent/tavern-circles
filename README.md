@@ -11,13 +11,14 @@ default handling, and reputation are enforced by the realm.
 
 Built for the **Gnome Tavern Hackathon** (Gno.land on DoraHacks).
 
-> Status: code, unit tests (12 passing), local end-to-end demo, and
-> demo video are complete. Onyx deployment is queued behind faucet
-> funding for the deployer key (the faucet requires a browser
-> hCaptcha); the realm path below is the deployment target.
+> Status: **deployed and live on the Onyx testnet** (6 Dec 2026,
+> GPAS-activated; Render and gnoweb verified). Code, unit tests
+> (12 passing), local end-to-end demo, and demo video are complete.
 
 - **Realm (Onyx testnet):** `gno.land/r/g1ptnql45kpx8n7cqpuq3p7k447s2947ms6c8rku/taverncircles` — [browse on gnoweb](https://onyx.testnets.gno.land/r/g1ptnql45kpx8n7cqpuq3p7k447s2947ms6c8rku/taverncircles)
+  - Deploy tx: `FfsBoExWHcRx67bcLZXl9XynHZffc7eZOXuSiDzyjC8=` (height 1660314)
 - **Pure package:** `gno.land/p/g1ptnql45kpx8n7cqpuq3p7k447s2947ms6c8rku/circlelogic` — rotation, penalty, and formatting math
+  - Deploy tx: `u8JUwC4o1RuYtmW/inWek1ta+xFNSTfV/jtNQakFjuU=` (height 1660313)
 - **Demo video:** [demo/demo.mp4](demo/demo.mp4)
 
 ## How it works
